@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <rect width="1000" height="1000" fill="#FFFFFF"/>
+  
+  <!-- Top bar -->
+  <rect x="200" y="300" width="600" height="120" rx="60" fill="#000000"/>
+  
+  <!-- Middle bar -->
+  <rect x="200" y="440" width="600" height="120" rx="60" fill="#000000"/>
+  
+  <!-- Bottom bar -->
+  <rect x="200" y="580" width="600" height="120" rx="60" fill="#000000"/>
+</svg>
